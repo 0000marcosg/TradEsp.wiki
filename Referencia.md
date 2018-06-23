@@ -1,0 +1,1 @@
+La seccion de referencia se debe dividir en dos secciones.
